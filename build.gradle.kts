@@ -24,6 +24,6 @@ dependencies {
 
     compileOnly(libs.jetbrains.annotations)
 
-    modImplementation("dev.jwall64:databridge:0.8.2-SNAPSHOT")
+    modImplementation("dev.jwall64:databridge:0.8.2")
 }
 
