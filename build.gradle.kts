@@ -10,8 +10,7 @@ Utils.setupResources(project, rootProject, "fabric.mod.json")
 dependencies {
 
     minecraft("com.mojang:minecraft:${project.properties["minecraft-version"]}")
-    mappings(loom.officialMojangMappings())
-    modImplementation("net.fabricmc:fabric-loader:${project.properties["fabric-loader-version"]}")
+    implementation("net.fabricmc:fabric-loader:${project.properties["fabric-loader-version"]}")
 
     // Fabric API
     val apiModules = listOf(
@@ -19,11 +18,10 @@ dependencies {
         "fabric-resource-loader-v0"
     )
     for(mod in apiModules) {
-        modApi(include(fabricApi.module(mod, "${project.properties["fabric-api-version"]}"))!!)
+        api(include(fabricApi.module(mod, "${project.properties["fabric-api-version"]}"))!!)
     }
 
     compileOnly(libs.jetbrains.annotations)
-
-    modImplementation("dev.jwall64:databridge:0.10.0")
+    implementation("dev.jwall64:databridge:0.12.2")
 }
 

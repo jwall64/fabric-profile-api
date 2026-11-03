@@ -11,7 +11,7 @@ import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.effect.MobEffectInstance;
-import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.PositionMoveRotation;
 import net.minecraft.world.item.ItemStack;
@@ -109,7 +109,7 @@ public class PlayerProfilesImpl {
                     spl.getZ(),
                     spl.getXRot(),
                     spl.getYRot(),
-                    EntityType.PLAYER,
+                    EntityTypes.PLAYER,
                     0,
                     velocity,
                     spl.getYHeadRot()
